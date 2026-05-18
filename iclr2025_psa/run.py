@@ -27,7 +27,7 @@ def get_results(dataset, prompt=None, pca=False, layers=[11,12,13,14,15], noise_
     random.seed(42)
     random.shuffle(train_data)
     random.shuffle(test_data)
-    train_data = train_data
+    train_data = train_data 
     test_data = test_data
 
     train_dataset = make_dataset(train_data, tokenizer)
